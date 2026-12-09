@@ -68,6 +68,7 @@ Phone-side counterpart to disposable email — same use case (avoid handing out 
 - [Mailcheck](https://www.mailcheck.ai) - API to check if an email address is a known disposable email address.
 - [disposable-list-audit](https://github.com/yasaiiko/disposable-list-audit) - Weekly check of which open disposable-email blocklists also block forwarding/relay services (SimpleLogin, addy.io, Firefox Relay, DuckDuckGo, Apple Hide My Email).
 - [Disposable Email Checker](https://ghostmails.cc/disposable-email-checker) - Checks a domain against three open disposable-email blocklists, entirely in the browser.
+- [FormGuard Disposable Email Checker](https://formguard.org/tools/disposable-email-checker/) - Free checker for whether an email domain is a known disposable provider; the same check is available for web forms via a free API.
 - [Track Awesome List](https://www.trackawesomelist.com) - Get the latest updates.
 
 ## License
