@@ -25,6 +25,7 @@
 - [TempMail Hub](https://tempmailhub.net/) - Free; Storage: selectable 10 min to 7 days; Features: 30 languages, Telegram bot, HTML-safe viewer.
 - [GhosterMail](https://ghostermail.com) - Free/paid; Storage: until you delete the mailbox; Features: free account required, **API**, **MCP server**, **sending emails**, up to 60 mailboxes in one click, 16 languages.
 - [Ghostmails](https://ghostmails.cc) - Free; Storage: 1 hour, extendable to 24 hours; Features: attachments, no registration, receive-only, 10 languages.
+- [inboxsink](https://inboxsink.com/) - Free; Storage: 1 hour; Features: no signup, verification codes and links extracted, API with wait route for automated tests, multiple languages.
 
 ### Open Source Software
 
