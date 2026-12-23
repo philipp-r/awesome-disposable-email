@@ -26,6 +26,8 @@
 - [GhosterMail](https://ghostermail.com) - Free/paid; Storage: until you delete the mailbox; Features: free account required, **API**, **MCP server**, **sending emails**, up to 60 mailboxes in one click, 16 languages.
 - [Ghostmails](https://ghostmails.cc) - Free; Storage: 1 hour, extendable to 24 hours; Features: attachments, no registration, receive-only, 10 languages.
 
+- [SealedInbox](https://sealedinbox.eu/en/) - Free; Storage: 15 minutes (extendable to 60 minutes); Features: automatic OTP and verification link extraction, receive-only, no registration, EU-hosted.
+
 ### Open Source Software
 
 - [Inboxkitten](https://github.com/uilicious/inboxkitten) - Disposable email service using Mailgun API. ([Demo](https://inboxkitten.com)) `MIT License` `Javascript`
